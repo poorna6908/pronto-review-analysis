@@ -1,4 +1,4 @@
-# Pronto App Review Analysis
+# App Review Analysis
 
 I analyzed public Google Play reviews of the Pronto house-help app to find out what unhappy customers complain about the most.
 
