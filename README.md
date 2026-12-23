@@ -63,11 +63,6 @@ Percentage of negative reviews mentioning each theme:
 - Calling 1-2 star reviews "negative" is a simple rule.
 - August and October are partial months, so month-to-month changes should be read carefully.
 
-## What I want to do next
-
-- Try a sentiment or topic model instead of keywords and compare the results.
-- Add App Store reviews and one or two competing apps.
-- Build a small professional-to-booking matching prototype using synthetic data.
 
 ## How to run it
 
@@ -77,11 +72,3 @@ pip install google-play-scraper pandas matplotlib
 
 Open the notebook and run all the cells. The first run downloads the reviews, and later runs reuse the saved CSV.
 
-## Tools used
-
-Python, pandas, matplotlib, google-play-scraper, Jupyter Notebook
-
-## About me
-
-Poorna Chandrika, B.E. CSE (AI & ML), Stanley College of Engineering and Technology for Women, Hyderabad
-GitHub: [your GitHub link] | LinkedIn: [your LinkedIn link]
